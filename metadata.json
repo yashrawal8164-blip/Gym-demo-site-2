@@ -1,0 +1,8 @@
+{
+  "name": "Ironforge Fitness Club",
+  "description": "High-contrast strength, hypertrophy, and conditioning gym website for Ironforge Fitness Club with interactive training programs, trainer profiles, sample membership tiers, filterable gallery, and direct WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
